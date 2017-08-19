@@ -1,0 +1,2 @@
+The pages can be found here (shot with my phone):
+[https://photos.google.com/share/AF1QipM63jdEiH4AZSmHFYxIyIsJRCOcjxOgyYhwuqatZGGbf2D1R87nJfyZKYWJgeIEVQ?key=YURWbXU5Mlp0ejBCaEstTzN6U20weGhOQkJFLVVR](https://photos.google.com/share/AF1QipM63jdEiH4AZSmHFYxIyIsJRCOcjxOgyYhwuqatZGGbf2D1R87nJfyZKYWJgeIEVQ?key=YURWbXU5Mlp0ejBCaEstTzN6U20weGhOQkJFLVVR)
