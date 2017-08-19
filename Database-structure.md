@@ -1,0 +1,26 @@
+Collections:
+* users
+    * username
+    * passwordHash
+* workers
+    * username
+    * passwordHash
+    * competencies[]
+    * completedProjects[]
+        * name
+        * competencies
+        * pictures[]
+        * userRatings[]
+        * userId
+        * rating
+    * userId
+    * rating
+* completedProjects
+    * name
+    * competencies
+    * pictures
+    * userRatings
+        * userId
+        * rating
+* competencies
+    * name
